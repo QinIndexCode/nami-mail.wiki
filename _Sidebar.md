@@ -16,7 +16,7 @@
 - [Large-file refactoring plan](REFACTORING-PLAN.en.md) · [中文](REFACTORING-PLAN.zh-CN.md)
 - [Windows Release Guide](RELEASING.en.md) · [中文](RELEASING.zh-CN.md)
 - [Roadmap](ROADMAP.en.md) · [中文](ROADMAP.zh-CN.md)
-- [Message Translation](TRANSLATION.en.md) · [中文](TRANSLATION.zh-CN.md)
+- [Message Body Translation](TRANSLATION.en.md) · [中文](TRANSLATION.zh-CN.md)
 
 **Agent**
 - [Agent Architecture](agent-architecture.en.md) · [中文](agent-architecture.zh-CN.md)
